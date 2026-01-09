@@ -28,7 +28,7 @@ This is a portfolio project showcasing various web development skills. The proje
 
 ## Live Demo
 
-You can view the live demo of the portfolio [here](#).
+You can view the live demo of the portfolio [here](https://ekanshps.github.io/Hacker-Portfolio/).
 
 ## Contributing
 
